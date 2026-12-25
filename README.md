@@ -29,4 +29,4 @@ O TicketFlow é uma interface estática de um sistema fictício de abertura e ac
 
 Projeto desenvolvido como atividade prática da disciplina de Desenvolvimento Web I.
 
-🔐 [[Acessar tela de Login](login.html)](https://nicollasnunes04.github.io/projeto-web2-ticketflow/)
+🔐 [[Acessar tela de Login]
