@@ -10,6 +10,17 @@ O TicketFlow é uma interface estática de um sistema fictício de abertura e ac
 - **Dashboard (`index.html`):** painel principal com visão geral dos chamados.
 - **Detalhes (`detalhe.html`):** visualização detalhada de um chamado específico.
 
+## 🖥️ Prévia do projeto
+
+### Tela de Login
+![Tela de Login](docs/login.png)
+
+### Dashboard
+![Dashboard](docs/index.png)
+
+### Detalhes do Chamado
+![Detalhes do Chamado](docs/detalhe.png)
+
 ## 🛠️ Tecnologias utilizadas
 
 - HTML5
