@@ -29,4 +29,15 @@ O TicketFlow é uma interface estática de um sistema fictício de abertura e ac
 
 Projeto desenvolvido como atividade prática da disciplina de Desenvolvimento Web I.
 
-🔐 [[Acessar tela de Login]
+## 🌐 Acesse o projeto
+
+[**Abrir TicketFlow**](https://nicollasnunes04.github.io/projeto-web2-ticketflow/)
+
+## 🔐 Como fazer login
+
+O sistema possui validações simples no formulário de login:
+
+- **E-mail:** pode utilizar qualquer combinação de caracteres ou números, desde que contenha letras antes e depois do `@`.
+- **Senha:** precisa ter no mínimo 8 caracteres e pelo menos 1 número.
+
+**Observação:** o login é demonstrativo e não exige credenciais reais.
