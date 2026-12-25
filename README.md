@@ -27,4 +27,4 @@ O TicketFlow é uma interface estática de um sistema fictício de abertura e ac
 
 ## 🎓 Contexto acadêmico
 
-Projeto desenvolvido como atividade prática da disciplina de Desenvolvimento Web II.
+Projeto desenvolvido como atividade prática da disciplina de Desenvolvimento Web I.
