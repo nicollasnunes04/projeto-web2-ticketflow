@@ -1,0 +1,143 @@
+button 
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: var(--peso-medio);
+    transition: background-color var(--duracao-transicao) ease, border-color var(--duracao-transicao) ease, color var(--duracao-transicao) ease, transform var(--duracao-transicao) ease;
+}
+
+button[type="submit"],
+.new-ticket {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--altura-controle);
+    padding: var(--espaco-s) var(--espaco-m);
+    background-color: var(--cor-primaria);
+    color: var(--cor-superficie);
+    border-radius: var(--raio-borda);
+    font-weight: var(--peso-medio);
+    text-decoration: none;
+}
+
+button[type="submit"]:hover,
+.new-ticket:hover {
+    background-color: var(--cor-primaria-escura);
+    color: var(--cor-superficie);
+    transform: scale(var(--escala-hover));
+}
+
+button:focus-visible,
+.new-ticket:focus-visible {
+    outline: 2px solid var(--cor-primaria);
+    outline-offset: 2px;
+}
+
+.status, .priority {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espaco-xs);
+    padding: var(--espaco-xs) var(--espaco-s);
+    border-radius: var(--raio-borda);
+    font-family: var(--fonte-corpo);
+    font-size: var(--tamanho-auxiliar);
+    font-weight: var(--peso-medio);
+    line-height: 1.2;
+}
+
+.status.open, .priority.high {
+    background-color: var(--cor-perigo-fundo);
+    color: var(--cor-perigo);
+}
+
+.status.in-progress, .priority.medium {
+    background-color: var(--cor-alerta-fundo);
+    color: var(--cor-alerta);
+}
+
+.status.resolved, .priority.low {
+    background-color: var(--cor-sucesso-fundo);
+    color: var(--cor-sucesso);
+}
+
+.user img, .ticket-user img, .requester img, .event img, .assignee img 
+{
+    display: block;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user img 
+{
+    width: 2rem;
+    height: 2rem;
+}
+
+.ticket-user img 
+{
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.requester img, .event img,
+.assignee img {
+    width: 3rem;
+    height: 3rem;
+}
+
+input, select, textarea 
+{
+    box-shadow: none;
+    outline: none;
+    transition: border-color var(--duracao-transicao) ease, box-shadow var(--duracao-transicao) ease;
+}
+
+input:focus, select:focus,
+textarea:focus 
+{
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 0 1px var(--cor-primaria);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--cor-primaria);
+    outline-offset: 2px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--cor-texto-secundario);
+}
+
+.form-group,
+.grupoform {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaco-s);
+}
+
+.form-group label,
+.grupoform label 
+{
+    font-family: var(--fonte-corpo);
+    font-size: var(--tamanho-texto);
+    font-weight: var(--peso-medio);
+    color: var(--cor-texto-principal);
+}
+
+.quick-actions button 
+{
+    width: 100%;
+    background-color: transparent;
+    color: var(--cor-texto-principal);
+    border: var(--espessura-borda) solid var(--cor-borda);
+}
+
+.quick-actions button:hover 
+{
+    background-color: var(--cor-fundo);
+    border-color: var(--cor-borda);
+}

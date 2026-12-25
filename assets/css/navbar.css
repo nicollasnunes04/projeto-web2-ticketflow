@@ -1,0 +1,51 @@
+.navbar 
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    height: var(--altura-navbar);
+
+    background-color: var(--cor-primaria-escura);
+}
+
+.navbar-content 
+{
+    width: 100%;
+    max-width: var(--largura-container);
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 var(--espaco-m);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo 
+{
+    font-family: var(--fonte-titulo);
+    font-size: 1.5rem;
+    font-weight: var(--peso-titulo);
+    color: var(--cor-superficie);
+}
+
+.user 
+{
+    display: flex;
+    align-items: center;
+    gap: var(--espaco-s);
+
+    font-family: var(--fonte-corpo);
+    font-size: var(--tamanho-texto);
+    font-weight: var(--peso-medio);
+    color: var(--cor-superficie);
+}
+
+@media (max-width: 900px) 
+{
+    .user span 
+    {
+        display: none;
+    }
+}

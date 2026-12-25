@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TicketFlow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/variaveis.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/componentes.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <nav class="navbar-content">
+
+        <div class="logo">
+            🎫 TicketFlow
+        </div>
+
+        <div class="user">
+
+            <span>
+                João Silva
+            </span>
+
+            <img
+                src="https://i.pravatar.cc/32?img=68"
+                alt="Foto de João Silva">
+
+        </div>
+
+    </nav>
+
+</header>
+
+<main class="dashboard-grid">
+
+    <aside class="sidebar">
+
+        <a href="#" class="new-ticket">
+            ➕ Novo chamado
+        </a>
+
+        <nav>
+
+            <ul class="menu">
+
+                <li>
+                    <a class="active" href="index.html">
+                        🏠 Visão geral
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        🎫 Todos os chamados
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        🟡 Em andamento
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        🟢 Resolvidos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        🔴 Urgentes
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        ⚙️ Configurações
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </aside>
+
+    <section class="dashboard-content">
+
+        <section class="page-header">
+
+            <h1>
+                Meus chamados
+            </h1>
+
+            <div class="actions">
+
+                <input
+                    type="search"
+                    placeholder="Buscar chamado">
+
+                <a href="#" class="new-ticket">
+                    ➕ Novo chamado
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="kpis">
+
+            <article class="kpi-card">
+
+                <span class="kpi-icon">
+                    🔴
+                </span>
+
+                <h2>
+                    2
+                </h2>
+
+                <p>
+                    Chamados abertos
+                </p>
+
+            </article>
+
+            <article class="kpi-card">
+
+                <span class="kpi-icon">
+                    🟡
+                </span>
+
+                <h2>
+                    2
+                </h2>
+
+                <p>
+                    Em andamento
+                </p>
+
+            </article>
+
+            <article class="kpi-card">
+
+                <span class="kpi-icon">
+                    🟢
+                </span>
+
+                <h2>
+                    2
+                </h2>
+
+                <p>
+                    Resolvidos hoje
+                </p>
+
+            </article>
+
+            <article class="kpi-card">
+
+                <span class="kpi-icon">
+                    ⏱️
+                </span>
+
+                <h2>
+                    2h 15min
+                </h2>
+
+                <p>
+                    Tempo médio de resposta
+                </p>
+
+            </article>
+
+        </section>
+
+        <section class="tickets">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Chamados recentes
+                </h2>
+
+                <a href="#">
+                    Ver todos
+                </a>
+
+            </div>
+
+            <div class="ticket-grid">
+
+                <a href="detalhe.html" class="ticket-card">
+
+                    <div class="ticket-top">
+
+                        <span class="status open">
+                            🔴 Aberto
+                        </span>
+
+                        <span class="priority high">
+                            🔴 Alta
+                        </span>
+
+                    </div>
+
+                    <span class="ticket-number">
+                        #TF-1042
+                    </span>
+
+                    <h3>
+                        Impressora não imprime documentos
+                    </h3>
+
+                    <span class="ticket-category">
+                       🖥️ Hardware
+                    </span>
+
+                    <div class="ticket-footer">
+
+                        <div class="ticket-user">
+
+                            <img
+                                src="https://i.pravatar.cc/24?img=47"
+                                alt="Foto de Fernanda Lima">
+
+                            <span>
+                                Fernanda Lima
+                            </span>
+
+                        </div>
+
+                        <time datetime="2026-07-14">
+                            14/07/2026
+                        </time>
+
+                    </div>
+
+                </a>
+
+                <a href="detalhe.html" class="ticket-card">
+
+                    <div class="ticket-top">
+
+                        <span class="status in-progress">
+                            🟡 Em andamento
+                        </span>
+
+                        <span class="priority medium">
+                            🟡 Média
+                        </span>
+
+                    </div>
+
+                    <span class="ticket-number">
+                        #TF-1041
+                    </span>
+
+                    <h3>
+                        Sistema de ponto travando ao registrar entrada
+                    </h3>
+
+                    <span class="ticket-category">
+                        💾 Software
+                    </span>
+
+                    <div class="ticket-footer">
+
+                        <div class="ticket-user">
+
+                            <img
+                                src="https://i.pravatar.cc/24?img=33"
+                                alt="Foto de Carlos Eduardo">
+
+                            <span>
+                                Carlos Eduardo
+                            </span>
+
+                        </div>
+
+                        <time datetime="2026-07-13">
+                            13/07/2026
+                        </time>
+
+                    </div>
+
+                </a>
+
+                <a href="detalhe.html" class="ticket-card">
+
+                    <div class="ticket-top">
+
+                        <span class="status resolved">
+                            🟢 Resolvido
+                        </span>
+
+                        <span class="priority low">
+                            🟢 Baixa
+                        </span>
+
+                    </div>
+
+                    <span class="ticket-number">
+                        #TF-1040
+                    </span>
+
+                    <h3>
+                        Solicitação de novo monitor
+                    </h3>
+
+                    <span class="ticket-category">
+                        🪑 Equipamento
+                    </span>
+
+                    <div class="ticket-footer">
+
+                        <div class="ticket-user">
+
+                            <img
+                                src="https://i.pravatar.cc/24?img=45"
+                                alt="Foto de Beatriz Souza">
+
+                            <span>
+                                Beatriz Souza
+                            </span>
+
+                        </div>
+
+                        <time datetime="2026-07-10">
+                            10/07/2026
+                        </time>
+
+                    </div>
+
+                </a>
+
+                <a href="detalhe.html" class="ticket-card">
+
+                    <div class="ticket-top">
+
+                        <span class="status open">
+                            🔴 Aberto
+                        </span>
+
+                        <span class="priority high">
+                            🔴 Alta
+                        </span>
+
+                    </div>
+
+                    <span class="ticket-number">
+                        #TF-1039
+                    </span>
+
+                    <h3>
+                        VPN não conecta fora da empresa
+                    </h3>
+
+                    <span class="ticket-category">
+                        📶 Rede
+                    </span>
+
+                    <div class="ticket-footer">
+
+                        <div class="ticket-user">
+
+                            <img
+                                src="https://i.pravatar.cc/24?img=13"
+                                alt="Foto de João Pedro Alves">
+
+                            <span>
+                                João Pedro Alves
+                            </span>
+
+                        </div>
+
+                        <time datetime="2026-07-12">
+                            12/07/2026
+                        </time>
+
+                    </div>
+
+                </a>
+
+                <a href="detalhe.html" class="ticket-card">
+
+                    <div class="ticket-top">
+
+                        <span class="status in-progress">
+                            🟡 Em andamento
+                        </span>
+
+                        <span class="priority medium">
+                            🟡 Média
+                        </span>
+
+                    </div>
+
+                    <span class="ticket-number">
+                        #TF-1038
+                    </span>
+
+                    <h3>
+                        E-mail corporativo não sincroniza no celular
+                    </h3>
+
+                    <span class="ticket-category">
+                        💾 Software
+                    </span>
+
+                    <div class="ticket-footer">
+
+                        <div class="ticket-user">
+
+                            <img
+                                src="https://i.pravatar.cc/24?img=25"
+                                alt="Foto de Marina Costa">
+
+                            <span>
+                                Marina Costa
+                            </span>
+
+                        </div>
+
+                        <time datetime="2026-07-11">
+                            11/07/2026
+                        </time>
+
+                    </div>
+
+                </a>
+
+                <a href="detalhe.html" class="ticket-card">
+
+                    <div class="ticket-top">
+
+                        <span class="status resolved">
+                            🟢 Resolvido
+                        </span>
+
+                        <span class="priority low">
+                            🟢 Baixa
+                        </span>
+
+                    </div>
+
+                    <span class="ticket-number">
+                        #TF-1037
+                    </span>
+
+                    <h3>
+                        Troca de cadeira ergonômica
+                    </h3>
+
+                    <span class="ticket-category">
+                        🪑 Infraestrutura
+                    </span>
+
+                    <div class="ticket-footer">
+
+                        <div class="ticket-user">
+                            <img
+                                src="https://i.pravatar.cc/24?img=53"
+                                alt="Foto de Rafael Nogueira">
+                            <span>
+                                Rafael Nogueira
+                            </span>
+
+                        </div>
+                        <time datetime="2026-07-09">
+                            09/07/2026
+                        </time>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </section>
+
+</main>
+
+</body>
+
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TicketFlow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/variaveis.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/componentes.css">
+    <link rel="stylesheet" href="assets/css/login.css">
+</head>
+
+<body>
+
+<main class="gridlog">
+
+    <section class="painel">
+
+        <header class="cabecalho">
+            <h2>🎫 TicketFlow</h2>
+        </header>
+
+        <p class="texto">
+            Chamados organizados, equipe tranquila.
+        </p>
+
+        <ul class="informa">
+            <li>⚡ Abertura de chamados em segundos</li>
+            <li>📊 Acompanhamento em tempo real</li>
+            <li>🔒 Acesso restrito à sua equipe</li>
+        </ul>
+
+        <footer class="footer">
+            <p>© 2026 TicketFlow — Sistema interno de suporte.</p>
+        </footer>
+
+    </section>
+
+    <section class="painellog">
+
+<form action="index.html" method="get">
+
+    <fieldset>
+
+        <h1>Bem-vindo de volta</h1>
+
+        <p>
+            Entre com sua conta para acessar os chamados
+        </p>
+
+        <div class="grupoform">
+
+            <label for="email">
+                E-mail
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="voce@empresa.com"
+                autocomplete="email"
+                required>
+
+        </div>
+
+        <div class="grupoform">
+
+            <label for="senha">
+                Senha
+            </label>
+
+            <input
+                type="password"
+                id="senha"
+                name="senha"
+                placeholder="Digite sua senha"
+                autocomplete="current-password"
+                required
+                minlength="8"
+                pattern="(?=.*[A-Za-z])(?=.*\d).{8,}"
+                title="A senha deve possuir pelo menos 8 caracteres, contendo ao menos uma letra e um número.">
+
+        </div>
+
+        <div class="opcoeslog">
+
+            <label class="lembrar">
+                <input
+                    type="checkbox"
+                    name="lembrar">
+
+                Manter-me conectado
+            </label>
+
+            <a href="#">
+                Esqueceu a senha?
+            </a>
+
+        </div>
+
+        <button type="submit">
+            Entrar
+        </button>
+
+        <p class="login-info">
+            Não tem uma conta? Fale com o administrador do sistema.
+        </p>
+
+    </fieldset>
+
+    </form>
+
+    </section>
+
+</main>
+
+</body>
+
+</html>

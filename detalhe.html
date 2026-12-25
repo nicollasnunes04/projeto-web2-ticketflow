@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TicketFlow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/variaveis.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/componentes.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/detalhe.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <nav class="navbar-content">
+
+        <div class="logo">
+            🎫 TicketFlow
+        </div>
+
+        <div class="user">
+
+            <span>
+                João Silva
+            </span>
+
+            <img
+                src="https://i.pravatar.cc/32?img=68"
+                alt="Foto de João Silva">
+
+        </div>
+
+    </nav>
+
+</header>
+
+<main class="detail-grid">
+
+    <nav class="breadcrumb">
+
+        <a href="index.html">
+            Chamados
+        </a>
+
+        <span>
+            /
+        </span>
+
+        <span>
+            #1042 Impressora não imprime documentos
+        </span>
+
+    </nav>
+
+    <section class="detail-content">
+
+        <header class="ticket-header">
+
+            <div>
+
+            <h1>
+                Impressora não imprime documentos
+            </h1>
+
+            <div class="badges">
+
+                <span class="status open">
+                    🔴 Aberto
+                </span>
+                <span class="priority high">
+                     🔴 Alta
+                </span>
+
+            </div>
+
+            </div>
+
+        </header>
+
+        <section class="metadata">
+
+            <div class="requester">
+
+            <img
+                src="https://i.pravatar.cc/48?img=47"
+                alt="Foto de Fernanda Lima">
+
+                <div>
+
+                <span>
+                    Solicitante
+                </span>
+
+                    <strong>
+                        Fernanda Lima
+                    </strong>
+
+                </div>
+
+            </div>
+
+            <div class="category">
+
+                <span>
+                    Categoria
+                </span>
+
+                <strong>
+                    🖥️ Hardware
+                </strong>
+
+            </div>
+
+            <div class="opening-date">
+
+                <span>
+                    Data de abertura
+                </span>
+
+                <time datetime="2026-07-14T14:32">
+                    14/07/2026 14:32
+                </time>
+
+            </div>
+
+        </section>
+
+        <section class="description">
+
+            <h2>
+                Descrição do problema
+            </h2>
+
+            <p>
+                A impressora do 3º andar não está imprimindo, aparece
+                "sem papel" mesmo com o papel colocado.
+            </p>
+
+        </section>
+
+        <section class="history">
+
+            <h2>
+                Histórico
+            </h2>
+
+            <ul class="timeline">
+
+                <li>        
+                    <article class="event">
+                           <img
+                            src="https://i.pravatar.cc/48?img=47"
+                            alt="Foto de Fernanda Lima">
+                        <div class="event-content">
+                        <div class="event-top">
+                             <strong>
+                                    Fernanda Lima abriu o chamado
+                                </strong>
+
+                                <time datetime="2026-07-14T14:32">
+                                    14/07/2026 14:32
+                                </time>
+                            </div>
+                            <p>
+                                A impressora do 3º andar não está imprimindo,
+                                aparece "sem papel" mesmo com o papel colocado.
+                            </p>
+                        </div>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="event">
+                        <img
+                            src="https://i.pravatar.cc/48?img=53"
+                            alt="Foto de Rafael Nogueira">
+                        <div class="event-content">
+
+                            <div class="event-top">
+                                <strong>
+                                    Rafael Nogueira comentou
+                                </strong>
+                                <time datetime="2026-07-14T15:10">
+                                    14/07/2026 15:10
+                                </time>
+                            </div>
+                            <p>
+                                Verificado remotamente, sensor de papel pode estar
+                                sujo. Vamos enviar um técnico ao local.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </li>
+
+                <li>
+
+                    <article class="event">
+                        <img
+                            src="https://i.pravatar.cc/48?img=53"
+                            alt="Foto de Rafael Nogueira">
+
+                        <div class="event-content">
+                            <div class="event-top">
+
+                                <strong>
+                                    Rafael Nogueira atualizou o status para
+                                    "Em andamento"
+                                </strong>
+                                <time datetime="2026-07-14T16:05">
+                                    14/07/2026 16:05
+                                </time>
+                            </div>
+                            <p>
+                                Técnico a caminho, previsão de atendimento até às 17h.
+                            </p>
+                        </div>
+                    </article>
+
+                </li>
+
+            </ul>
+
+        </section>
+        <section class="update">
+
+    <h2>
+        Adicionar atualização
+    </h2>
+
+    <form>
+
+        <fieldset>
+
+            <legend>
+                Adicionar atualização
+            </legend>
+
+            <div class="form-group">
+
+                <label for="status">
+                    Novo status
+                </label>
+
+                <select
+                    id="status"
+                    name="status"
+                    required>
+
+                    <option value="">
+                        Selecione um status
+                    </option>
+
+                    <option value="aberto">
+                        Aberto
+                    </option>
+
+                    <option value="andamento">
+                        Em andamento
+                    </option>
+
+                    <option value="resolvido">
+                        Resolvido
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="comentario">
+                    Comentário
+                </label>
+
+                <textarea
+                    id="comentario"
+                    name="comentario"
+                    placeholder="Descreva a atualização do chamado"
+                    minlength="10"
+                    required
+                    title="O comentário deve possuir no mínimo 10 caracteres."></textarea>
+
+            </div>
+
+            <button type="submit">
+                Enviar atualização
+            </button>
+
+        </fieldset>
+
+    </form>
+
+</section>
+
+    </section>
+
+    <aside class="detail-sidebar">
+
+        <section class="details-card">
+
+            <h2>
+                Detalhes do chamado
+            </h2>
+
+            <dl>
+
+                <div>
+                    <dt>Status</dt>
+                    <dd>🔴 Aberto</dd>
+                </div>
+
+                <div>
+                    <dt>Prioridade</dt>
+                    <dd>🔴 Alta</dd>
+                </div>
+
+                <div>
+                    <dt>Categoria</dt>
+                    <dd>🖥️ Hardware</dd>
+                </div>
+
+                <div>
+                    <dt>Departamento</dt>
+                    <dd>TI</dd>
+                </div>
+
+                <div>
+                    <dt>Data de abertura</dt>
+                    <dd>
+                        <time datetime="2026-07-14T14:32">
+                            14/07/2026 14:32
+                        </time>
+                    </dd>
+                </div>
+
+                <div>
+                    <dt>Última atualização</dt>
+                    <dd>
+                        <time datetime="2026-07-14T16:05">
+                            14/07/2026 16:05
+                        </time>
+                    </dd>
+                </div>
+
+                <div>
+                    <dt>Responsável</dt>
+
+                    <dd>
+
+                        <div class="assignee">
+
+                            <img
+                                src="https://i.pravatar.cc/48?img=53"
+                                alt="Foto de Rafael Nogueira">
+
+                            <span>
+                                Equipe de Suporte N1
+                            </span>
+
+                        </div>
+
+                    </dd>
+
+                </div>
+
+            </dl>
+
+        </section>
+
+        <section class="quick-actions">
+
+            <h2>
+                Ações rápidas
+            </h2>
+            <button type="button">
+                Reatribuir chamado
+            </button>
+            <button type="button">
+                Marcar como urgente
+            </button>
+            <button type="button">
+                Fechar chamado
+            </button>
+
+        </section>
+
+    </aside>
+
+</main>
+
+</body>
+
+</html>
